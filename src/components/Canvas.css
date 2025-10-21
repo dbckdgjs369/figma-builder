@@ -1,0 +1,16 @@
+.canvas {
+  flex: 1;
+  height: 100vh;
+  background-color: #f5f5f5;
+  overflow: auto;
+  position: relative;
+}
+
+.canvas-grid {
+  min-width: 100%;
+  min-height: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+  position: relative;
+}
